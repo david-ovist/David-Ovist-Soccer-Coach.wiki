@@ -1,0 +1,1 @@
+[David Ovist](https://davidovist.com/) teaches skills in developmentally appropriate stages and led a group of children to success. From quick and correct decision making to a hard-working attitude, these attributes will extend from the soccer field into a child’s life as a volunteer youth soccer coach.
